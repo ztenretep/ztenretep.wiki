@@ -1,11 +1,13 @@
 <table>
 <tr><td>ANSI</td><td>American National Standards Institute</td></tr>
+<tr><td>CLI</td><td>Command Line Interface</td></tr>
 <tr><td>CSI</td><td>Control Sequence Introducer</td></tr>
 <tr><td>CR</td><td>Carriage Return</td></tr>
 <tr><td>DPoS</td><td>Delegated Proof-of-Stake</td></tr>
 <tr><td>EC</td><td>Elliptic Curve</td></tr>
 <tr><td>ECDSA</td><td>Elliptic Curve Digital Signature Algorithm</td></tr>
 <tr><td>edsk</td><td>sekret key based on Ed25519</td></tr>
+<tr><td>GUI</td><td>Graphical User Interface</td></tr>
 <tr><td>LPoS</td><td>Liquid Proof-of-Stake</td></tr>
 <tr><td>NL</td><td>New Line</td></tr>
 <tr><td>opg</td><td>operation group</td></tr>
