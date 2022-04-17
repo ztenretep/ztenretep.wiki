@@ -1,3 +1,5 @@
+Abbreviations used within the repositories:
+
 <table>
 <tr><td>ANSI</td><td>American National Standards Institute</td></tr>
 <tr><td>CLI</td><td>Command Line Interface</td></tr>
