@@ -3,8 +3,8 @@
 <table>
 <tr><td>ANSI</td><td>American National Standards Institute</td></tr>
 <tr><td>CLI</td><td>Command Line Interface</td></tr>
-<tr><td>CSI</td><td>Control Sequence Introducer</td></tr>
 <tr><td>CR</td><td>Carriage Return</td></tr>
+<tr><td>CSI</td><td>Control Sequence Introducer</td></tr>
 <tr><td>DPoS</td><td>Delegated Proof-of-Stake</td></tr>
 <tr><td>EC</td><td>Elliptic Curve</td></tr>
 <tr><td>ECDSA</td><td>Elliptic Curve Digital Signature Algorithm</td></tr>
