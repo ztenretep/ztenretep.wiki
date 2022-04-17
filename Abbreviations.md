@@ -1,4 +1,5 @@
 <table>
+<tr><td>ANSI</td><td>American National Standards Institute</td></tr>
 <tr><td>CSI</td><td>Control Sequence Introducer</td></tr>
 <tr><td>CR</td><td>Carriage Return</td></tr>
 <tr><td>DPoS</td><td>Delegated Proof-of-Stake</td></tr>
