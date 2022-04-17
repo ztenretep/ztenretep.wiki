@@ -1,4 +1,4 @@
-Abbreviations used within the repositories:
+<p align="justify">Abbreviations used within the repositories:</p>
 
 <table>
 <tr><td>ANSI</td><td>American National Standards Institute</td></tr>
@@ -10,6 +10,7 @@ Abbreviations used within the repositories:
 <tr><td>ECDSA</td><td>Elliptic Curve Digital Signature Algorithm</td></tr>
 <tr><td>edsk</td><td>sekret key based on Ed25519</td></tr>
 <tr><td>GUI</td><td>Graphical User Interface</td></tr>
+<tr><td>HTML</td><td>Hypertext Markup Language</td></tr>
 <tr><td>LPoS</td><td>Liquid Proof-of-Stake</td></tr>
 <tr><td>NL</td><td>New Line</td></tr>
 <tr><td>opg</td><td>operation group</td></tr>
