@@ -1,3 +1,3 @@
 Welcome to the ztenretep wiki!
 
-Main stuff can be found here.
+Main stuff valid for all repositories can be found here.
