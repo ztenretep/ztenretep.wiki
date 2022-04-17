@@ -1,10 +1,12 @@
 <table>
 <tr><td>CSI</td><td>Control Sequence Introducer</td></tr>
+<tr><td>CR</td><td>Carriage Return</td></tr>
 <tr><td>DPoS</td><td>Delegated Proof-of-Stake</td></tr>
 <tr><td>EC</td><td>Elliptic Curve</td></tr>
 <tr><td>ECDSA</td><td>Elliptic Curve Digital Signature Algorithm</td></tr>
 <tr><td>edsk</td><td>sekret key based on Ed25519</td></tr>
 <tr><td>LPoS</td><td>Liquid Proof-of-Stake</td></tr>
+<tr><td>NL</td><td>New Line</td></tr>
 <tr><td>opg</td><td>operation group</td></tr>
 <tr><td>OS</td><td>Operation System</td></tr>
 <tr><td>p2sk</td><td>sekret key based on P-256</td></tr>
