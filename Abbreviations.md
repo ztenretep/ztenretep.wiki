@@ -14,6 +14,7 @@
 <tr><td>HTML</td><td>Hypertext Markup Language</td></tr>
 <tr><td>LPoS</td><td>Liquid Proof-of-Stake</td></tr>
 <tr><td>NL</td><td>New Line</td></tr>
+<tr><td>NFT</td><td>Non-fungible Token</td></tr>
 <tr><td>opg</td><td>operation group</td></tr>
 <tr><td>OS</td><td>Operation System</td></tr>
 <tr><td>p2sk</td><td>sekret key based on P-256</td></tr>
