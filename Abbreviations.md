@@ -23,6 +23,7 @@
 <tr><td>PDF</td><td>Portable Document Format</td></tr>
 <tr><td>PEP</td><td>Python Enhancement Proposal</td></tr>
 <tr><td>PI</td><td>Python Interpreter</td></tr>
+<tr><td>pip</td><td>pip installs packages</td></tr>
 <tr><td>pk</td><td>public key</td></tr>
 <tr><td>pkh</td><td>public key hash</td></tr>
 <tr><td>PoS</td><td>Proof-of-Stake</td></tr>
