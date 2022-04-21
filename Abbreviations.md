@@ -21,6 +21,8 @@
 <tr><td>OS</td><td>Operation System</td></tr>
 <tr><td>p2sk</td><td>sekret key based on P-256</td></tr>
 <tr><td>PDF</td><td>Portable Document Format</td></tr>
+<tr><td>PEP</td><td>Python Enhancement Proposal</td></tr>
+<tr><td>PI</td><td>Python Interpreter</td></tr>
 <tr><td>pk</td><td>public key</td></tr>
 <tr><td>pkh</td><td>public key hash</td></tr>
 <tr><td>PoS</td><td>Proof-of-Stake</td></tr>
