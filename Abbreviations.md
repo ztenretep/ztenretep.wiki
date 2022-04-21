@@ -4,6 +4,7 @@
 <tr><td>ANSI</td><td>American National Standards Institute</td></tr>
 <tr><td>ASCII</td><td>American Standard Code for Information Interchange</td></tr>
 <tr><td>BIP</td><td>Bitcoin Improvement Proposal</td></tr>
+<tr><td>BSD</td><td>Berkeley Software Distribution</td></tr>
 <tr><td>CLI</td><td>Command Line Interface</td></tr>
 <tr><td>CR</td><td>Carriage Return</td></tr>
 <tr><td>CSI</td><td>Control Sequence Introducer</td></tr>
