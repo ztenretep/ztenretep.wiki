@@ -19,6 +19,7 @@
 <tr><td>NPoS</td><td>Nominated Proof-of-Stake </td></tr>
 <tr><td>opg</td><td>operation group</td></tr>
 <tr><td>OS</td><td>Operation System</td></tr>
+<tr><td>OSI</td><td>Open Source Initiative</td></tr>
 <tr><td>p2sk</td><td>sekret key based on P-256</td></tr>
 <tr><td>PDF</td><td>Portable Document Format</td></tr>
 <tr><td>PEP</td><td>Python Enhancement Proposal</td></tr>
