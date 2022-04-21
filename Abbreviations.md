@@ -27,4 +27,5 @@
 <tr><td>RPC</td><td>Remote Procedure Call</td></tr>
 <tr><td>sk</td><td>secret key</td></tr>
 <tr><td>spsk</td><td>sekret key based on Secp256k1</td></tr>
+<tr><td>WIF</td><td>Wallet Import Format</td></tr>
 </table>
