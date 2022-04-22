@@ -17,9 +17,7 @@
 <tr><td>GUI</td><td>Graphical User Interface</td></tr>
 <tr><td>HTML</td><td>Hypertext Markup Language</td></tr>
 <tr><td>LPoS</td><td>Liquid Proof-of-Stake</td></tr>
-
-<tr><td>MIT</td><td></td></tr>
-
+<tr><td>MIT</td><td>Massachusetts Institute of Technology</td></tr>
 <tr><td>NFT</td><td>Non-fungible Token</td></tr>
 <tr><td>NL</td><td>New Line</td></tr>
 <tr><td>NPoS</td><td>Nominated Proof-of-Stake </td></tr>
