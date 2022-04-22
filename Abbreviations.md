@@ -3,6 +3,7 @@
 <table>
 <tr><td>ANSI</td><td>American National Standards Institute</td></tr>
 <tr><td>ASCII</td><td>American Standard Code for Information Interchange</td></tr>
+<tr><td>BEP</td><td>Binance Smart Chain Evolution Proposal</td></tr>
 <tr><td>BIP</td><td>Bitcoin Improvement Proposal</td></tr>
 <tr><td>BSD</td><td>Berkeley Software Distribution</td></tr>
 <tr><td>CLI</td><td>Command Line Interface</td></tr>
@@ -12,9 +13,13 @@
 <tr><td>EC</td><td>Elliptic Curve</td></tr>
 <tr><td>ECDSA</td><td>Elliptic Curve Digital Signature Algorithm</td></tr>
 <tr><td>edsk</td><td>sekret key based on Ed25519</td></tr>
+<tr><td>ERC</td><td>Ethereum Request for Comment,</td></tr>
 <tr><td>GUI</td><td>Graphical User Interface</td></tr>
 <tr><td>HTML</td><td>Hypertext Markup Language</td></tr>
 <tr><td>LPoS</td><td>Liquid Proof-of-Stake</td></tr>
+
+<tr><td>MIT</td><td></td></tr>
+
 <tr><td>NFT</td><td>Non-fungible Token</td></tr>
 <tr><td>NL</td><td>New Line</td></tr>
 <tr><td>NPoS</td><td>Nominated Proof-of-Stake </td></tr>
@@ -31,6 +36,9 @@
 <tr><td>PoS</td><td>Proof-of-Stake</td></tr>
 <tr><td>PoW</td><td>Proof-of-Work</td></tr>
 <tr><td>PyPi</td><td>Python Package Index</td></tr>
+
+<tr><td>QR Code</td><td></td></tr>
+
 <tr><td>RPC</td><td>Remote Procedure Call</td></tr>
 <tr><td>sk</td><td>secret key</td></tr>
 <tr><td>spsk</td><td>sekret key based on Secp256k1</td></tr>
