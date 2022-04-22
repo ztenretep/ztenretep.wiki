@@ -37,7 +37,7 @@
 <tr><td>PoW</td><td>Proof-of-Work</td></tr>
 <tr><td>PyPi</td><td>Python Package Index</td></tr>
 
-<tr><td>QR Code</td><td></td></tr>
+<tr><td>QR&nbsp;Code</td><td></td></tr>
 
 <tr><td>RPC</td><td>Remote Procedure Call</td></tr>
 <tr><td>sk</td><td>secret key</td></tr>
