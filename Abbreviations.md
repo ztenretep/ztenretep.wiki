@@ -36,9 +36,7 @@
 <tr><td>PoS</td><td>Proof-of-Stake</td></tr>
 <tr><td>PoW</td><td>Proof-of-Work</td></tr>
 <tr><td>PyPi</td><td>Python Package Index</td></tr>
-
-<tr><td>QR&nbsp;Code</td><td></td></tr>
-
+<tr><td>QR&nbsp;Code</td><td>Quick Response Code</td></tr>
 <tr><td>RPC</td><td>Remote Procedure Call</td></tr>
 <tr><td>sk</td><td>secret key</td></tr>
 <tr><td>spsk</td><td>sekret key based on Secp256k1</td></tr>
