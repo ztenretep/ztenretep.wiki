@@ -39,4 +39,5 @@
 <tr><td>sk</td><td>secret key</td></tr>
 <tr><td>spsk</td><td>sekret key based on Secp256k1</td></tr>
 <tr><td>WIF</td><td>Wallet Import Format</td></tr>
+<tr><td>Xprv</td><td>Extended private key</td></tr>
 </table>
