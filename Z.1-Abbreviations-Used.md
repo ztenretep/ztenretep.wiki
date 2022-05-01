@@ -7,6 +7,7 @@
 <tr><td>BIP</td><td>Bitcoin Improvement Proposal</td></tr>
 <tr><td>BSD</td><td>Berkeley Software Distribution</td></tr>
 <tr><td>CLI</td><td>Command Line Interface</td></tr>
+<tr><td>CPU</td><td>Central Processing Unit</td></tr>
 <tr><td>CR</td><td>Carriage Return</td></tr>
 <tr><td>CSI</td><td>Control Sequence Introducer</td></tr>
 <tr><td>DPoS</td><td>Delegated Proof-of-Stake</td></tr>
@@ -14,6 +15,7 @@
 <tr><td>ECDSA</td><td>Elliptic Curve Digital Signature Algorithm</td></tr>
 <tr><td>edsk</td><td>sekret key based on Ed25519</td></tr>
 <tr><td>ERC</td><td>Ethereum Request for Comment,</td></tr>
+<tr><td>GPU</td><td>Graphics Processing Unit</td></tr>
 <tr><td>GUI</td><td>Graphical User Interface</td></tr>
 <tr><td>HD wallet</td><td>Hierarchical Deterministic wallet</td></tr>
 <tr><td>HTML</td><td>Hypertext Markup Language</td></tr>
