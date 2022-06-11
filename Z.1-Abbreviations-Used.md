@@ -19,6 +19,7 @@
 <tr><td>GUI</td><td>Graphical User Interface</td></tr>
 <tr><td>HD wallet</td><td>Hierarchical Deterministic wallet</td></tr>
 <tr><td>HTML</td><td>Hypertext Markup Language</td></tr>
+<tr><td>JSON</td><td>JavaScript Object Notation</td></tr>
 <tr><td>LPoS</td><td>Liquid Proof-of-Stake</td></tr>
 <tr><td>MIT</td><td>Massachusetts Institute of Technology</td></tr>
 <tr><td>NFT</td><td>Non-fungible Token</td></tr>
@@ -38,6 +39,7 @@
 <tr><td>PoW</td><td>Proof-of-Work</td></tr>
 <tr><td>PyPi</td><td>Python Package Index</td></tr>
 <tr><td>QR&nbsp;Code</td><td>Quick Response Code</td></tr>
+<tr><td>RFC</td><td>Request for Comments</td></tr>
 <tr><td>RPC</td><td>Remote Procedure Call</td></tr>
 <tr><td>sk</td><td>secret key</td></tr>
 <tr><td>spsk</td><td>sekret key based on Secp256k1</td></tr>
